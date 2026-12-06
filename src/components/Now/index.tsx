@@ -5,13 +5,46 @@ function Now() {
   return (
     <section className={styles.now}>
       <h2 className={styles.sectionTitle}>what i'm up to now</h2>
-      <p className={styles.lastUpdated}>last updated: july 2026</p>
+      <p className={styles.lastUpdated}>last updated: december 2026</p>
       <p className={styles.description}>
         this is my 'now' page, if you're on this website you probably have an idea of who i am and what i do, 
         so this page is dedicated to talking about what i've been up to recently. 
         this page is inspired by <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer">derek sivers' idea of a now page</a>. 
       </p>
       <div className={styles.container}>
+        <div className={styles.subsection}>
+          <h3>what i'm consuming</h3>
+          <p>
+            i haven't been watching as many movies as i would like to be. i have the free time but i have not been gravitating towards 
+            long form content as of late. i want to get back into consuming media with more intentionality, i'm also trying to read a little 
+            and find new music to listen to instead of listening to the same songs over and over. if i could recommend something, i would tell people 
+            to go see <i>wildwood</i>, just go see it, even if you don't find the story compelling, you should see it for the spectacle.
+          </p>
+        </div>
+        <div className={styles.subsection}>
+          <h3>what i'm creating</h3>
+          <p>
+            haven't been working on much tech related projects, but i have been trying to write more often. i write in my journal and the notes app on my 
+            phone but only just recently i've let people read my ramblings. i'm going to write about whatever's on my mind, and even if there's nothing 
+            particularly on my mind, i still want to write about something.
+          </p>
+        </div>
+        <div className={styles.subsection}>
+          <h3>how i'm moving</h3>
+          <p>
+            i've been playing <i>waaaaaaayyy</i> too much volleyball lately. i'm starting to feel it in my knees and somehow shin splints, my body aches 
+            the day after always, and i never find the time to stretch properly. i think i need to approach it differently and take better care of my body 
+            so that i can actually keep playing when i'm way older. 
+          </p>
+        </div>
+      </div>
+      <hr className={styles.divider} />
+      <h2 className={styles.sectionTitle}>archive</h2>
+      <p className={styles.lastUpdated}>previous versions of this page</p>
+      <div className={styles.container}>
+        <div className={styles.archiveEntry}>
+          <h3>july 2026</h3>
+        </div>
         <div className={styles.subsection}>
           <h3>what i'm consuming</h3>
           <p>
@@ -38,9 +71,6 @@ function Now() {
           </p>
         </div>
       </div>
-      <hr className={styles.divider} />
-      <h2 className={styles.sectionTitle}>archive</h2>
-      <p className={styles.lastUpdated}>previous versions of this page</p>
       <div className={styles.container}>
         <div className={styles.archiveEntry}>
           <h3>march 2026</h3>
