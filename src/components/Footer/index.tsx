@@ -8,6 +8,8 @@ function Footer() {
     <footer className={styles.footer}>
       <span className={styles.name}>justin edward gnananadchtheram</span>
       <div className={styles.socials}>
+        <div data-webring="ca" data-member="justin-gna" className={styles.webring}></div>
+        <script src="https://webring.ca/embed.js" defer></script>
         <a
           href="https://linkedin.com/in/justin-gna"
           target="_blank"

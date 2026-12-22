@@ -29,6 +29,11 @@
   gap: 24px;
 }
 
+.webring {
+  --webring-color: #{vars.$color-text-muted};
+  --webring-accent: #{vars.$color-text};
+}
+
 .socialLink {
   color: vars.$color-text-muted;
   display: flex;
