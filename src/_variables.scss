@@ -5,7 +5,8 @@
 // --- Font Families ---
 // CSS variables supplied by next/font/google (see app/layout.tsx).
 $font-heading: var(--font-playfair), Georgia, 'Times New Roman', serif;
-$font-body: var(--font-inter), 'Helvetica Neue', Arial, sans-serif;
+// Arrows must come first: --font-inter includes an Arial fallback that has ← and → which look off
+$font-body: var(--font-inter-arrows), var(--font-inter), 'Helvetica Neue', Arial, sans-serif;
 
 // --- Heading Styles ---
 // h1: Hero/page title
