@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare'
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -22,3 +23,6 @@ const nextConfig: NextConfig = {
 }
 
 export default nextConfig
+
+// Gives `next dev` the wrangler.jsonc bindings, backed by a local database.
+if (process.env.NODE_ENV === 'development') initOpenNextCloudflareForDev()

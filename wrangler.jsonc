@@ -8,6 +8,14 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "justin-website-chat",
+      "database_id": "5c5e740e-cc69-4f09-9fc4-3c8fda6c575b",
+      "migrations_dir": "migrations"
+    }
+  ],
   "vars": {
     "NEXT_PUBLIC_LETTERBOXD_API_URL": "https://letterboxd-diary-api.justinedward8.workers.dev"
   }
